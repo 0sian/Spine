@@ -169,7 +169,7 @@ class ComicActivity : ComponentActivity() {
                                 label, fontSize = 14.sp, fontWeight = FontWeight.SemiBold,
                                 color = if (rtl == value) Color(0xFF161616) else Color.White,
                                 modifier = Modifier.clip(RoundedCornerShape(50))
-                                    .background(if (rtl == value) Color(0xFFD7F25A) else Color(0xFF2E2E2E))
+                                    .background(if (rtl == value) Color(0xFFF2EEE3) else Color(0xFF2E2E2E))
                                     .clickable { rtl = value; store.edit().putBoolean("rtl:$key", value).apply() }
                                     .padding(horizontal = 16.dp, vertical = 10.dp),
                             )

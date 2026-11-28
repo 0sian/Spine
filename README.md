@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.png" width="132" alt="Spine icon" />
-
-# Spine
-
-**A reading app that looks like a bookshelf and reads like it was designed on purpose.**
+<img src="docs/banner.png" alt="Spine: a reading app that looks like a bookshelf and reads like it was designed on purpose" />
 
 Reading apps are either clunky or boring. Spine is neither — your EPUBs stand on tilted-book shelves with their real covers, and every page is themeable down to the typeface.
 

@@ -48,7 +48,7 @@ import androidx.compose.ui.unit.sp
 private val Bg = Color(0xFF161616)
 private val TextHi = Color(0xFFF1F1F1)
 private val TextLo = Color(0xFF9A9A9A)
-private val Accent = Color(0xFFD7F25A)
+private val Accent = Color(0xFFF2EEE3)
 
 @Composable
 fun LibraryScreen(
@@ -344,7 +344,7 @@ private fun CollectionStack(books: List<Book>) {
 
 @Composable
 private fun SelectedMark(modifier: Modifier) {
-    Box(modifier.background(Color(0x33D7F25A)).border(3.dp, Accent, RoundedCornerShape(4.dp))) {
+    Box(modifier.background(Color(0x33F2EEE3)).border(3.dp, Accent, RoundedCornerShape(4.dp))) {
         Text(
             "✓", color = Color(0xFF161616), fontSize = 16.sp, fontWeight = FontWeight.Bold,
             modifier = Modifier.align(Alignment.TopEnd).padding(8.dp).size(28.dp).clip(CircleShape).background(Accent).wrapContentSize(Alignment.Center),
